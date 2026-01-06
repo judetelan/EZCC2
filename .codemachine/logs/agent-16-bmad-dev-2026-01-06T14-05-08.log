@@ -1,0 +1,678 @@
+[CYAN]===╭─ Agent 16: bmad-dev ───────────────────────────────────────────
+[CYAN]   Started: 2026-01-06 14:05:08
+[CYAN]   Prompt: # System Files Protection
+[CYAN]╰───────────────────────────────────────────────────────────────
+
+[CYAN]   > OpenCode is analyzing your request...
+[GREEN:BOLD]   + glob
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories
+[RUNNING]* I'll help you find and work on the next ready story. Let me start by checking for sprint status and locating the next story to develop.
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/2-4-add-edit-card-functionality.md
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/2-5-add-delete-card-with-confirmat...
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-6-add-edit-purchase-payment.md
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-7-add-delete-purchase-payment.md
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/4-1-integrate-google-gemini-api.md
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/5-1-implement-separate-calendar-o-...
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/agents/behavior-architect.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/agents/file-assembler.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/agents/founder-architect.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/agents/operational-architect.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/agents/structural-data-architect.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/agents/ui-ux-architect.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/architecture-2026-01-06.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/code-review-report-2026-01-06.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/critical-issues-fixed-2026-01-06.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/epics-2026-01-06.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/prd-2026-01-05.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/sprint-update-complete-2026-01-06.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/2-4-add-edit-card-functionality.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/2-5-add-delete-card-with-confirmation.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-6-add-edit-purchase-payment.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-7-add-delete-purchase-payment.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/4-1-integrate-google-gemini-api.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/5-1-implement-separate-calendar-o-auth-consent.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/6-10-display-interest-paid-metrics.md
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/6-11-build-charts-with-recharts.md
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/architecture-2026-01-06.md
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-6-add-edit-purchase-payment.md
+[GREEN:BOLD]   + glob
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/cards/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | total 8
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:49 .
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:40 ..
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:40 new
+[GREEN:DIM]      | -rwxrwxrwx 1 jajtelan jajtelan 4315 Jan  6 19:48 page.tsx
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | total 8
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:49 .
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:40 ..
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:39 new
+[GREEN:DIM]      | -rwxrwxrwx 1 jajtelan jajtelan 4138 Jan  6 19:48 page.tsx
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/lib/validations.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/page.tsx
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/page.tsx
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/lib/session.ts
+[GREEN:BOLD]   + glob
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2
+[GREEN:BOLD]   + glob
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/new/page.tsx
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/new/page.tsx
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/new/page.tsx
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/new/page.tsx
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/api/payments
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/api/purchases
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | total 0
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan 512 Jan  6 16:38 .
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan 512 Jan  6 08:40 ..
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan 512 Jan  6 19:49 auth
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan 512 Jan  6 21:50 insights
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan 512 Jan  6 08:46 payments
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan 512 Jan  6 08:46 purchases
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | total 4
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:46 .
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 16:38 ..
+[GREEN:DIM]      | -rwxrwxrwx 1 jajtelan jajtelan 1767 Jan  6 19:50 route.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | total 4
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 08:46 .
+[GREEN:DIM]      | drwxrwxrwx 1 jajtelan jajtelan  512 Jan  6 16:38 ..
+[GREEN:DIM]      | -rwxrwxrwx 1 jajtelan jajtelan 1906 Jan  6 19:47 route.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/api/purchases/route.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/api/payments/route.ts
+[GREEN:BOLD]   + bash
+[GREEN:BOLD]   + bash
+[RUNNING]* Starting Story 3.6: Add Edit Purchase/Payment
+
+📋 Context Loaded
+Story and project context available for implementation
+
+🚀 Starting Fresh Implementation
+
+Story: 3-6-add-edit-purchase-payment
+Story Status: in-progress
+First incomplete task: Task 1: Create edit purchase page component (AC: 1, 2, 3, 4)
+[GREEN:BOLD]   + write
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + write
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | > ezcc@0.1.0 test
+[GREEN:DIM]      | > vitest app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [1m[46m RUN [49m[22m [36mv4.0.16 [39m[90m/mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/purchases/[id]/edit/__tests__/actions.test.ts[2m [ app/purchases/[id]/edit/__tests__/actions.test.ts ][22m
+[GREEN:DIM]      | [31m[1mError[22m: Failed to resolve import "../actions" from "app/purchases/[id]/edit/__tests__/actions.test.ts". Does the file exist?[39m
+[GREEN:DIM]      |   Plugin: [35mvite:import-analysis[39m
+[GREEN:DIM]      |   File: [36m/mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts[39m:2:0
+[GREEN:DIM]      | [33m  29 |    redirect: vi.fn()
+[GREEN:DIM]      |   30 |  }));
+[GREEN:DIM]      |   31 |  const __vi_import_0__ = await import("../actions");
+[GREEN:DIM]      |      |                                       ^
+[GREEN:DIM]      |   32 |  const __vi_import_1__ = await import("@/lib/prisma");
+[GREEN:DIM]      |   33 |  import { describe, it, expect, vi, beforeEach } from "vitest";[39m
+[GREEN:DIM]      | [90m [2m❯[22m TransformPluginContext._formatLog node_modules/vite/dist/node/chunks/config.js:[2m28998:43[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m TransformPluginContext.error node_modules/vite/dist/node/chunks/config.js:[2m28995:14[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m normalizeUrl node_modules/vite/dist/node/chunks/config.js:[2m27118:18[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m node_modules/vite/dist/node/chunks/config.js:[2m27176:32[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m TransformPluginContext.transform node_modules/vite/dist/node/chunks/config.js:[2m27144:4[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m EnvironmentPluginContainer.transform node_modules/vite/dist/node/chunks/config.js:[2m28796:14[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m loadAndTransform node_modules/vite/dist/node/chunks/config.js:[2m22669:26[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [2mno tests[22m
+[GREEN:DIM]      | [2m   Start at [22m 22:09:04
+[GREEN:DIM]      | [2m   Duration [22m 33.04s[2m (transform 68ms, setup 3.95s, import 0ms, tests 0ms, environment 26.76s)[22m
+[RUNNING]* Now moving to GREEN phase: Implementing server actions
+[GREEN:BOLD]   + write
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/actions.ts
+[GREEN:BOLD]   + write
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/actions.ts
+[GREEN:BOLD]   + write
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/page.tsx
+[GREEN:BOLD]   + write
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/page.tsx
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/page.tsx
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/page.tsx
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | npm error Missing script: "test"
+[GREEN:DIM]      | npm error
+[GREEN:DIM]      | npm error To see a list of scripts, run:
+[GREEN:DIM]      | npm error   npm run
+[GREEN:DIM]      | npm error A complete log of this run can be found in: /home/jajtelan/.npm/_logs/2026-01-06T14_11_19_520Z-debug-0.log
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | npm error Missing script: "test"
+[GREEN:DIM]      | npm error
+[GREEN:DIM]      | npm error To see a list of scripts, run:
+[GREEN:DIM]      | npm error   npm run
+[GREEN:DIM]      | npm error A complete log of this run can be found in: /home/jajtelan/.npm/_logs/2026-01-06T14_11_24_804Z-debug-0.log
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/package.json
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | Unknown command: "test:run"
+[GREEN:DIM]      |
+[GREEN:DIM]      | To see a list of supported npm commands, run:
+[GREEN:DIM]      |   npm help
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | npm error Missing script: "test:run"
+[GREEN:DIM]      | npm error
+[GREEN:DIM]      | npm error To see a list of scripts, run:
+[GREEN:DIM]      | npm error   npm run
+[GREEN:DIM]      | npm error A complete log of this run can be found in: /home/jajtelan/.npm/_logs/2026-01-06T14_11_51_965Z-debug-0.log
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | npm error Missing script: "test"
+[GREEN:DIM]      | npm error
+[GREEN:DIM]      | npm error To see a list of scripts, run:
+[GREEN:DIM]      | npm error   npm run
+[GREEN:DIM]      | npm error A complete log of this run can be found in: /home/jajtelan/.npm/_logs/2026-01-06T14_11_56_284Z-debug-0.log
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | -rwxrwxrwx 1 jajtelan jajtelan  62 Jan  6 04:23 package.json
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2
+[GREEN:DIM]      | -rwxrwxrwx 1 jajtelan jajtelan 1369 Jan  6 21:47 ezcc/package.json
+[GREEN:DIM]      | -rwxrwxrwx 1 jajtelan jajtelan   62 Jan  6 04:23 package.json
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | npm error Missing script: "test:run"
+[GREEN:DIM]      | npm error
+[GREEN:DIM]      | npm error To see a list of scripts, run:
+[GREEN:DIM]      | npm error   npm run
+[GREEN:DIM]      | npm error A complete log of this run can be found in: /home/jajtelan/.npm/_logs/2026-01-06T14_12_14_301Z-debug-0.log
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | npm warn exec The following package was not found and will be installed: vitest@4.0.16
+[GREEN:DIM]      |
+[GREEN:DIM]      | [1m[46m RUN [49m[22m [36mv4.0.16 [39m[90m/mnt/c/Users/jajtelan/Desktop/EZCC2[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts[2m [ ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts ][22m
+[GREEN:DIM]      | [31m[1mError[22m: Cannot find package '@/lib/validations' imported from '/mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/actions.ts'[39m
+[GREEN:DIM]      | [36m [2m❯[22m ezcc/app/purchases/[id]/edit/actions.ts:[2m8:1[22m[39m
+[GREEN:DIM]      |     [90m  6| [39m[35mimport[39m prisma [35mfrom[39m [32m'@/lib/prisma'[39m
+[GREEN:DIM]      |     [90m  7| [39m[35mimport[39m { getServerSession } [35mfrom[39m [32m'@/lib/session'[39m
+[GREEN:DIM]      |     [90m  8| [39m[35mimport[39m { [33mUpdatePurchaseSchema[39m } [35mfrom[39m [32m'@/lib/validations'[39m
+[GREEN:DIM]      |     [90m   | [39m[31m^[39m
+[GREEN:DIM]      |     [90m  9| [39m
+[GREEN:DIM]      |     [90m 10| [39m[35mexport[39m [35masync[39m [35mfunction[39m [34mupdatePurchase[39m(formData[33m:[39m [33mFormData[39m) {
+[GREEN:DIM]      | [90m [2m❯[22m ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts:[2m2:1[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [2mno tests[22m
+[GREEN:DIM]      | [2m   Start at [22m 22:12:56
+[GREEN:DIM]      | [2m   Duration [22m 761ms[2m (transform 293ms, setup 0ms, import 0ms, tests 0ms, environment 0ms)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/vitest.config.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [1m[46m RUN [49m[22m [36mv4.0.16 [39m[90m/mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |  [31m❯[39m app/purchases/[id]/edit/__tests__/actions.test.ts [2m([22m[2m7 tests[22m[2m | [22m[31m2 failed[39m[2m)[22m[32m 9[2mms[22m[39m
+[GREEN:DIM]      | [31m     [31m×[31m should successfully update purchase with valid data[39m[32m 5[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject update when amount is not positive[32m 1[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject update when amount is negative[32m 0[2mms[22m[39m
+[GREEN:DIM]      | [31m     [31m×[31m should update card balance when amount changes[39m[32m 0[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should prevent editing another users purchase[32m 0[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject when purchase not found[32m 0[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should validate required fields are not empty[32m 0[2mms[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 2 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/purchases/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePurchase server action[2m > [22mshould successfully update purchase with valid data
+[GREEN:DIM]      | [31m[1mAssertionError[22m: promise rejected "TypeError: Cannot read properties of unde…" instead of resolving[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/purchases/[id]/edit/__tests__/actions.test.ts:[2m62:42[22m[39m
+[GREEN:DIM]      |     [90m 60| [39m    })
+[GREEN:DIM]      |     [90m 61| [39m
+[GREEN:DIM]      |     [90m 62| [39m    [35mawait[39m [34mexpect[39m([34mupdatePurchase[39m(formData))[33m.[39mresolves[33m.[39mnot[33m.[39m[34mtoThrow[39m()
+[GREEN:DIM]      |     [90m   | [39m                                         [31m^[39m
+[GREEN:DIM]      |     [90m 63| [39m    [34mexpect[39m(prisma[33m.[39mpurchase[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m 64| [39m      where[33m:[39m { id[33m:[39m [32m'purchase-123'[39m }[33m,[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[1mCaused by: TypeError[22m: Cannot read properties of undefined (reading 'userId')[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePurchase app/purchases/[id]/edit/actions.ts:[2m41:29[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m app/purchases/[id]/edit/__tests__/actions.test.ts:[2m62:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/purchases/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePurchase server action[2m > [22mshould update card balance when amount changes
+[GREEN:DIM]      | [31m[1mTypeError[22m: Cannot read properties of undefined (reading 'userId')[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePurchase app/purchases/[id]/edit/actions.ts:[2m41:29[22m[39m
+[GREEN:DIM]      |     [90m 39| [39m  }
+[GREEN:DIM]      |     [90m 40| [39m
+[GREEN:DIM]      |     [90m 41| [39m  [35mif[39m (existingPurchase[33m.[39mcard[33m.[39muserId [33m!==[39m session[33m.[39muserId) {
+[GREEN:DIM]      |     [90m   | [39m                            [31m^[39m
+[GREEN:DIM]      |     [90m 42| [39m    throw new Error('Access denied. You can only edit your own purchas…
+[GREEN:DIM]      |     [90m 43| [39m  }
+[GREEN:DIM]      | [90m [2m❯[22m app/purchases/[id]/edit/__tests__/actions.test.ts:[2m117:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m5 passed[39m[22m[90m (7)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:13:23
+[GREEN:DIM]      | [2m   Duration [22m 32.54s[2m (transform 264ms, setup 3.66s, import 1.23s, tests 9ms, environment 25.85s)[22m
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [1m[46m RUN [49m[22m [36mv4.0.16 [39m[90m/mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |  [31m❯[39m app/purchases/[id]/edit/__tests__/actions.test.ts [2m([22m[2m7 tests[22m[2m | [22m[31m2 failed[39m[2m)[22m[32m 26[2mms[22m[39m
+[GREEN:DIM]      | [31m     [31m×[31m should successfully update purchase with valid data[39m[32m 12[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject update when amount is not positive[32m 3[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject update when amount is negative[32m 3[2mms[22m[39m
+[GREEN:DIM]      | [31m     [31m×[31m should update card balance when amount changes[39m[32m 2[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should prevent editing another users purchase[32m 1[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject when purchase not found[32m 1[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should validate required fields are not empty[32m 1[2mms[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 2 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/purchases/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePurchase server action[2m > [22mshould successfully update purchase with valid data
+[GREEN:DIM]      | [31m[1mAssertionError[22m: promise rejected "TypeError: __vite_ssr_import_2__.default.…" instead of resolving[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/purchases/[id]/edit/__tests__/actions.test.ts:[2m66:42[22m[39m
+[GREEN:DIM]      |     [90m 64| [39m    } [35mas[39m any)
+[GREEN:DIM]      |     [90m 65| [39m
+[GREEN:DIM]      |     [90m 66| [39m    [35mawait[39m [34mexpect[39m([34mupdatePurchase[39m(formData))[33m.[39mresolves[33m.[39mnot[33m.[39m[34mtoThrow[39m()
+[GREEN:DIM]      |     [90m   | [39m                                         [31m^[39m
+[GREEN:DIM]      |     [90m 67| [39m    [34mexpect[39m(prisma[33m.[39mpurchase[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m 68| [39m      where[33m:[39m { id[33m:[39m [32m'purchase-123'[39m }[33m,[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[1mCaused by: TypeError[22m: __vite_ssr_import_2__.default.$transaction is not a function[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePurchase app/purchases/[id]/edit/actions.ts:[2m47:16[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m app/purchases/[id]/edit/__tests__/actions.test.ts:[2m66:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/purchases/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePurchase server action[2m > [22mshould update card balance when amount changes
+[GREEN:DIM]      | [31m[1mTypeError[22m: __vite_ssr_import_2__.default.$transaction is not a function[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePurchase app/purchases/[id]/edit/actions.ts:[2m47:16[22m[39m
+[GREEN:DIM]      |     [90m 45| [39m  const amountChanged = existingPurchase.amount !== validatedData.amou…
+[GREEN:DIM]      |     [90m 46| [39m
+[GREEN:DIM]      |     [90m 47| [39m  [35mawait[39m prisma[33m.[39m[34m$transaction[39m([35masync[39m (tx) [33m=>[39m {
+[GREEN:DIM]      |     [90m   | [39m               [31m^[39m
+[GREEN:DIM]      |     [90m 48| [39m    [35mawait[39m tx[33m.[39mpurchase[33m.[39m[34mupdate[39m({
+[GREEN:DIM]      |     [90m 49| [39m      where[33m:[39m { id[33m:[39m purchaseId }[33m,[39m
+[GREEN:DIM]      | [90m [2m❯[22m app/purchases/[id]/edit/__tests__/actions.test.ts:[2m125:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m5 passed[39m[22m[90m (7)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:16:32
+[GREEN:DIM]      | [2m   Duration [22m 31.16s[2m (transform 265ms, setup 3.35s, import 1.25s, tests 26ms, environment 24.80s)[22m
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [90m 76| [39m
+[GREEN:DIM]      |     [90m 77| [39m    [35mawait[39m [34mexpect[39m([34mupdatePurchase[39m(formData))[33m.[39mresolves[33m.[39mnot[33m.[39m[34mtoThrow[39m()
+[GREEN:DIM]      |     [90m 78| [39m    [34mexpect[39m(prisma[33m.[39mpurchase[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m   | [39m                                   [31m^[39m
+[GREEN:DIM]      |     [90m 79| [39m      where[33m:[39m { id[33m:[39m [32m'purchase-123'[39m }[33m,[39m
+[GREEN:DIM]      |     [90m 80| [39m      data[33m:[39m {
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/purchases/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePurchase server action[2m > [22mshould update card balance when amount changes
+[GREEN:DIM]      | [31m[1mAssertionError[22m: expected "vi.fn()" to be called with arguments: [ { where: { id: 'card-123' }, …(1) } ][90m
+[GREEN:DIM]      |
+[GREEN:DIM]      | Number of calls: [1m0[22m
+[GREEN:DIM]      | [31m[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/purchases/[id]/edit/__tests__/actions.test.ts:[2m138:38[22m[39m
+[GREEN:DIM]      |     [90m136| [39m    [35mawait[39m [34mupdatePurchase[39m(formData)
+[GREEN:DIM]      |     [90m137| [39m
+[GREEN:DIM]      |     [90m138| [39m    [34mexpect[39m(prisma[33m.[39mcreditCard[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m   | [39m                                     [31m^[39m
+[GREEN:DIM]      |     [90m139| [39m      where[33m:[39m { id[33m:[39m [32m'card-123'[39m }[33m,[39m
+[GREEN:DIM]      |     [90m140| [39m      data[33m:[39m { currentBalance[33m:[39m { decrement[33m:[39m [34m500[39m } }[33m,[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m5 passed[39m[22m[90m (7)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:17:28
+[GREEN:DIM]      | [2m   Duration [22m 32.08s[2m (transform 246ms, setup 3.51s, import 1.24s, tests 12ms, environment 25.77s)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/purchases/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [1m[46m RUN [49m[22m [36mv4.0.16 [39m[90m/mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |  [32m✓[39m app/purchases/[id]/edit/__tests__/actions.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:18:45
+[GREEN:DIM]      | [2m   Duration [22m 32.71s[2m (transform 285ms, setup 3.89s, import 1.39s, tests 9ms, environment 25.79s)[22m
+[RUNNING]* Perfect! All purchase edit tests passing (7/7) ✓
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 3 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould successfully update payment with valid data
+[GREEN:DIM]      | [31m[1mAssertionError[22m: promise rejected "TypeError: Cannot read properties of unde…" instead of resolving[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m81:41[22m[39m
+[GREEN:DIM]      |     [90m 79| [39m    vi[33m.[39m[34mmocked[39m(prisma[33m.[39mpayment[33m.[39mfindUnique)[33m.[39m[34mmockResolvedValue[39m(oldPayment)
+[GREEN:DIM]      |     [90m 80| [39m
+[GREEN:DIM]      |     [90m 81| [39m    [35mawait[39m [34mexpect[39m([34mupdatePayment[39m(formData))[33m.[39mresolves[33m.[39mnot[33m.[39m[34mtoThrow[39m()
+[GREEN:DIM]      |     [90m   | [39m                                        [31m^[39m
+[GREEN:DIM]      |     [90m 82| [39m    [34mexpect[39m(prisma[33m.[39mpayment[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m 83| [39m      where[33m:[39m { id[33m:[39m [32m'payment-123'[39m }[33m,[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[1mCaused by: TypeError[22m: Cannot read properties of undefined (reading 'userId')[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePayment app/payments/[id]/edit/actions.ts:[2m39:28[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m81:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould recalculate interest when amount changes
+[GREEN:DIM]      | [31m[1mTypeError[22m: Cannot read properties of undefined (reading 'userId')[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePayment app/payments/[id]/edit/actions.ts:[2m39:28[22m[39m
+[GREEN:DIM]      |     [90m 37| [39m  }
+[GREEN:DIM]      |     [90m 38| [39m
+[GREEN:DIM]      |     [90m 39| [39m  [35mif[39m (existingPayment[33m.[39mcard[33m.[39muserId [33m!==[39m session[33m.[39muserId) {
+[GREEN:DIM]      |     [90m   | [39m                           [31m^[39m
+[GREEN:DIM]      |     [90m 40| [39m    throw new Error('Access denied. You can only edit your own payment…
+[GREEN:DIM]      |     [90m 41| [39m  }
+[GREEN:DIM]      | [90m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m135:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould update card balance when amount changes
+[GREEN:DIM]      | [31m[1mTypeError[22m: Cannot read properties of undefined (reading 'userId')[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePayment app/payments/[id]/edit/actions.ts:[2m39:28[22m[39m
+[GREEN:DIM]      |     [90m 37| [39m  }
+[GREEN:DIM]      |     [90m 38| [39m
+[GREEN:DIM]      |     [90m 39| [39m  [35mif[39m (existingPayment[33m.[39mcard[33m.[39muserId [33m!==[39m session[33m.[39muserId) {
+[GREEN:DIM]      |     [90m   | [39m                           [31m^[39m
+[GREEN:DIM]      |     [90m 40| [39m    throw new Error('Access denied. You can only edit your own payment…
+[GREEN:DIM]      |     [90m 41| [39m  }
+[GREEN:DIM]      | [90m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m164:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m5 passed[39m[22m[90m (8)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:19:27
+[GREEN:DIM]      | [2m   Duration [22m 32.07s[2m (transform 255ms, setup 3.41s, import 1.15s, tests 14ms, environment 25.50s)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould update card balance when amount changes
+[GREEN:DIM]      | [31m[1mReferenceError[22m: card is not defined[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m179:7[22m[39m
+[GREEN:DIM]      |     [90m177| [39m      billingMonth[33m:[39m [32m'2026-01'[39m[33m,[39m
+[GREEN:DIM]      |     [90m178| [39m      notes[33m:[39m [32m'Old notes'[39m[33m,[39m
+[GREEN:DIM]      |     [90m179| [39m      card[33m:[39m card[33m,[39m
+[GREEN:DIM]      |     [90m   | [39m      [31m^[39m
+[GREEN:DIM]      |     [90m180| [39m    }
+[GREEN:DIM]      |     [90m181| [39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould prevent editing another users payment
+[GREEN:DIM]      | [31m[1mReferenceError[22m: card is not defined[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m210:7[22m[39m
+[GREEN:DIM]      |     [90m208| [39m      billingMonth[33m:[39m [32m'2026-01'[39m[33m,[39m
+[GREEN:DIM]      |     [90m209| [39m      notes[33m:[39m [32m'Old notes'[39m[33m,[39m
+[GREEN:DIM]      |     [90m210| [39m      card[33m:[39m card[33m,[39m
+[GREEN:DIM]      |     [90m   | [39m      [31m^[39m
+[GREEN:DIM]      |     [90m211| [39m    }
+[GREEN:DIM]      |     [90m212| [39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m4 failed[39m[22m[2m | [22m[1m[32m4 passed[39m[22m[90m (8)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:23:42
+[GREEN:DIM]      | [2m   Duration [22m 35.77s[2m (transform 270ms, setup 4.36s, import 1.11s, tests 14ms, environment 28.40s)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould recalculate interest when amount changes
+[GREEN:DIM]      | [31m[1mReferenceError[22m: card is not defined[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m148:7[22m[39m
+[GREEN:DIM]      |     [90m146| [39m      billingMonth[33m:[39m [32m'2026-01'[39m[33m,[39m
+[GREEN:DIM]      |     [90m147| [39m      notes[33m:[39m [32m'Old notes'[39m[33m,[39m
+[GREEN:DIM]      |     [90m148| [39m      card[33m:[39m card[33m,[39m
+[GREEN:DIM]      |     [90m   | [39m      [31m^[39m
+[GREEN:DIM]      |     [90m149| [39m    }
+[GREEN:DIM]      |     [90m150| [39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m6 passed[39m[22m[90m (8)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:25:05
+[GREEN:DIM]      | [2m   Duration [22m 31.49s[2m (transform 255ms, setup 3.47s, import 1.17s, tests 13ms, environment 25.08s)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [90m 99| [39m    [34mexpect[39m(prisma[33m.[39mpayment[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m100| [39m      where[33m:[39m { id[33m:[39m [32m'payment-123'[39m }[33m,[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[1mCaused by: TypeError[22m: Cannot read properties of undefined (reading 'userId')[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePayment app/payments/[id]/edit/actions.ts:[2m39:28[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m98:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m7 passed[39m[22m[90m (8)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:27:18
+[GREEN:DIM]      | [2m   Duration [22m 31.63s[2m (transform 210ms, setup 3.57s, import 1.17s, tests 16ms, environment 25.09s)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/actions.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [31m       [31m×[31m should dismiss insight successfully[39m[32m 35[2mms[22m[39m
+[GREEN:DIM]      | [31m       [31m×[31m should mark insight as applied successfully[39m[32m 36[2mms[22m[39m
+[GREEN:DIM]      | [31m       [31m×[31m should return 400 for invalid action[39m[32m 32[2mms[22m[39m
+[GREEN:DIM]      | [31m       [31m×[31m should handle database errors[39m[32m 26[2mms[22m[39m
+[GREEN:DIM]      |  [32m✓[39m app/purchases/[id]/edit/__tests__/actions.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m lib/__tests__/gemini-service.test.ts[2m > [22mGeminiService[2m > [22mcanGenerateInsight[2m > [22mshould reset count on new day
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m lib/__tests__/gemini-service.test.ts[2m > [22mGeminiService[2m > [22mgeneratePayoffStrategy[2m > [22mshould return payoff strategy for valid card data
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m lib/__tests__/gemini-service.test.ts[2m > [22mGeminiService[2m > [22mgenerateUtilizationWarning[2m > [22mshould return warning for high utilization cards
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m lib/__tests__/gemini-service.test.ts[2m > [22mGeminiService[2m > [22mgenerateSpendingPattern[2m > [22mshould return spending analysis for purchase data
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mGET[2m > [22mshould return 401 if not authenticated
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mGET[2m > [22mshould return cached insights when daily limit reached
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mGET[2m > [22mshould return empty array when no cards exist
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mGET[2m > [22mshould generate insights when cards exist and under limit
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mGET[2m > [22mshould handle API errors gracefully
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mPOST[2m > [22mshould return 401 if not authenticated
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mPOST[2m > [22mshould dismiss insight successfully
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mPOST[2m > [22mshould mark insight as applied successfully
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mPOST[2m > [22mshould return 400 for invalid action
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/api/insights/__tests__/route.test.ts[2m > [22m/api/insights[2m > [22mPOST[2m > [22mshould handle database errors
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould successfully update payment with valid data
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m1 passed[39m[22m[90m (2)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m14 passed[39m[22m[90m (15)[39m
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [31m     [31m×[31m should successfully update payment with valid data[39m[32m 7[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject update when amount is not positive[32m 2[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject update when amount is negative[32m 0[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should recalculate interest when amount changes[32m 1[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should update card balance when amount changes[32m 1[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should prevent editing another users payment[32m 0[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should reject when payment not found[32m 0[2mms[22m[39m
+[GREEN:DIM]      |      [32m✓[39m should validate required fields are not empty[32m 0[2mms[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [41m[1m FAIL [22m[49m app/payments/[id]/edit/__tests__/actions.test.ts[2m > [22mupdatePayment server action[2m > [22mshould successfully update payment with valid data
+[GREEN:DIM]      | [31m[1mAssertionError[22m: promise rejected "TypeError: Cannot read properties of unde…" instead of resolving[39m
+[GREEN:DIM]      | [36m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m98:41[22m[39m
+[GREEN:DIM]      |     [90m 96| [39m    vi[33m.[39m[34mmocked[39m(prisma[33m.[39mpayment[33m.[39mfindUnique)[33m.[39m[34mmockResolvedValue[39m(oldPayment)
+[GREEN:DIM]      |     [90m 97| [39m
+[GREEN:DIM]      |     [90m 98| [39m    [35mawait[39m [34mexpect[39m([34mupdatePayment[39m(formData))[33m.[39mresolves[33m.[39mnot[33m.[39m[34mtoThrow[39m()
+[GREEN:DIM]      |     [90m   | [39m                                        [31m^[39m
+[GREEN:DIM]      |     [90m 99| [39m    [34mexpect[39m(prisma[33m.[39mpayment[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m100| [39m      where[33m:[39m { id[33m:[39m [32m'payment-123'[39m }[33m,[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[1mCaused by: TypeError[22m: Cannot read properties of undefined (reading 'userId')[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePayment app/payments/[id]/edit/actions.ts:[2m39:28[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m98:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m7 passed[39m[22m[90m (8)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:29:50
+[GREEN:DIM]      | [2m   Duration [22m 31.91s[2m (transform 244ms, setup 3.29s, import 1.17s, tests 14ms, environment 25.42s)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [36m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m113:41[22m[39m
+[GREEN:DIM]      |     [90m111| [39m    } [35mas[39m any)
+[GREEN:DIM]      |     [90m112| [39m
+[GREEN:DIM]      |     [90m113| [39m    [35mawait[39m [34mexpect[39m([34mupdatePayment[39m(formData))[33m.[39mresolves[33m.[39mnot[33m.[39m[34mtoThrow[39m()
+[GREEN:DIM]      |     [90m   | [39m                                        [31m^[39m
+[GREEN:DIM]      |     [90m114| [39m    [34mexpect[39m(prisma[33m.[39mpayment[33m.[39mupdate)[33m.[39m[34mtoHaveBeenCalledWith[39m({
+[GREEN:DIM]      |     [90m115| [39m      where[33m:[39m { id[33m:[39m [32m'payment-123'[39m }[33m,[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[1mCaused by: Error[22m: Card not found[39m
+[GREEN:DIM]      | [36m [2m❯[22m Module.updatePayment app/payments/[id]/edit/actions.ts:[2m48:11[22m[39m
+[GREEN:DIM]      | [90m [2m❯[22m app/payments/[id]/edit/__tests__/actions.test.ts:[2m113:5[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m1 passed[39m[22m[90m (2)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m14 passed[39m[22m[90m (15)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:31:23
+[GREEN:DIM]      | [2m   Duration [22m 13.13s[2m (transform 508ms, setup 2.20s, import 1.60s, tests 25ms, environment 20.45s)[22m
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/app/payments/[id]/edit/__tests__/actions.test.ts
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | [1m[46m RUN [49m[22m [36mv4.0.16 [39m[90m/mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      |  [32m✓[39m app/purchases/[id]/edit/__tests__/actions.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+[GREEN:DIM]      |  [32m✓[39m app/payments/[id]/edit/__tests__/actions.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+[GREEN:DIM]      |
+[GREEN:DIM]      | [2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[GREEN:DIM]      | [2m      Tests [22m [1m[32m15 passed[39m[22m[90m (15)[39m
+[GREEN:DIM]      | [2m   Start at [22m 22:33:30
+[GREEN:DIM]      | [2m   Duration [22m 14.46s[2m (transform 487ms, setup 2.45s, import 1.51s, tests 14ms, environment 23.09s)[22m
+[RUNNING]* Perfect! All tests passing (15/15) ✓
+[GREEN:BOLD]   + bash
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/lib/__tests__/gemini-service.test.ts
+[GREEN:DIM]      |     8:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    22:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    33:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    39:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    57:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    67:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    68:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    70:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   112:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/lib/gemini-service.ts
+[GREEN:DIM]      |    63:45  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |    84:42  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   103:47  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   117:39  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   117:55  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   136:43  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   136:59  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   155:44  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   155:60  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |   174:37  warning  'cards' is defined but never used         @typescript-eslint/no-unused-vars
+[GREEN:DIM]      |   174:44  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |
+[GREEN:DIM]      | /mnt/c/Users/jajtelan/Desktop/EZCC2/ezcc/lib/prisma.ts
+[GREEN:DIM]      |   24:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+[GREEN:DIM]      |
+[GREEN:DIM]      | ✖ 50 problems (37 errors, 13 warnings)
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-6-add-edit-purchase-payment.md
+[RUNNING]* Now updating story file with completion status
+[GREEN:BOLD]   + edit
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-6-add-edit-purchase-payment.md
+[GREEN:BOLD]   + read
+[GREEN:DIM]      | mnt/c/Users/jajtelan/Desktop/EZCC2/.codemachine/artifacts/stories/3-6-add-edit-purchase-payment.md

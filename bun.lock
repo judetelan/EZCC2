@@ -1,0 +1,14 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "opencode-linux-x64": "^1.1.3",
+      },
+    },
+  },
+  "packages": {
+    "opencode-linux-x64": ["opencode-linux-x64@1.1.3", "", { "os": "linux", "cpu": "x64" }, "sha512-Zty3b1kKfgYPvQlrfQh6jCl8cvTZ85KazVzsGcYmFhNMIOkdgBJqNoSWmgt51zTz6Qb8pkbkIDMKqX9YL9ffIw=="],
+  }
+}

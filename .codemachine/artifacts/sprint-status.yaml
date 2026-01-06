@@ -1,0 +1,121 @@
+# generated: 2026-01-06
+# project: ezcc
+# project_key: 
+# tracking_system: file-system
+# story_location: stories
+# 
+# STATUS DEFINITIONS:
+# ==================
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+# #
+#   Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+# #
+#   Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+# #
+#   Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+# #
+# WORKFLOW NOTES:
+# ===============
+#   - Epic transitions to 'in-progress' automatically when first story is created
+#   - Stories can be worked in parallel if team capacity allows
+#   - SM typically creates next story after previous one is 'done' to incorporate learnings
+#   - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+# 
+
+generated: 2026-01-06
+project: ezcc
+project_key: 
+tracking_system: file-system
+story_location: stories
+
+development_status:
+      epic-1: done
+   1-1-initialize-next-js-project: done
+   1-2-set-up-shadcn-ui-design-system: done
+   1-3-configure-postgresql-database-with-prisma: done
+   1-4-implement-google-o-auth-2-0-authentication: done
+   1-5-create-session-management: done
+   1-6-implement-middleware-for-route-protection: done
+   1-7-build-user-profile-management: done
+      epic-1-retrospective: optional
+
+      epic-2: done
+   2-1-create-add-credit-card-form: done
+   2-2-build-credit-cards-listing-page: done
+   2-3-implement-card-details-view: done
+   2-4-add-edit-card-functionality: done
+   2-5-add-delete-card-with-confirmation: done
+   2-6-implement-card-validation: done
+      epic-2-retrospective: optional
+
+      epic-3: done
+   3-1-create-log-purchase-form: done
+   3-2-build-purchase-history-page: done
+   3-3-create-log-payment-form: done
+   3-4-build-payment-history-page: done
+   3-5-implement-balance-updates: done
+   3-6-add-edit-purchase-payment: ready-for-dev
+   3-7-add-delete-purchase-payment: ready-for-dev
+   3-8-implement-input-validation: done
+      epic-3-retrospective: optional
+
+      epic-4: in-progress
+   4-1-integrate-google-gemini-api: in-progress
+   4-2-generate-insights-on-dashboard-load: backlog
+   4-3-create-payoff-strategy-recommendations: backlog
+   4-4-calculate-interest-savings-projections: backlog
+   4-5-generate-debt-free-date-projections: backlog
+   4-6-create-spending-pattern-alerts: backlog
+   4-7-create-utilization-warnings: backlog
+   4-8-implement-insight-caching: backlog
+   4-9-build-insight-display-component: backlog
+   4-10-implement-insight-actions: backlog
+      epic-4-retrospective: optional
+
+      epic-5: in-progress
+   5-1-implement-separate-calendar-o-auth-consent: ready-for-dev
+   5-2-create-calendar-events-for-payment-due-dates: backlog
+   5-3-set-multi-level-reminders: backlog
+   5-4-update-calendar-events-on-payment-changes: backlog
+   5-5-mark-calendar-events-complete: backlog
+   5-6-display-sync-status-indicator: backlog
+   5-7-implement-exponential-backoff-retry: backlog
+   5-8-show-calendar-sync-unavailable-toast: backlog
+      epic-5-retrospective: optional
+
+      epic-6: in-progress
+   6-1-display-total-credit-limit: done
+   6-2-display-total-debt: done
+   6-3-display-total-available-credit: done
+   6-4-display-overall-utilization-percentage: done
+   6-5-create-credit-summary-cards: done
+   6-6-display-per-card-summary: done
+   6-7-implement-utilization-visualization: done
+   6-8-display-upcoming-payments: in-progress
+   6-9-create-per-bank-credit-summary: ready-for-dev
+   6-10-display-interest-paid-metrics: ready-for-dev
+   6-11-build-charts-with-recharts: ready-for-dev
+   6-12-implement-date-range-filters: ready-for-dev
+      epic-6-retrospective: optional
+
+      epic-7: backlog
+   7-1-build-public-landing-page: done
+   7-2-implement-csv-export: backlog
+   7-3-implement-pdf-export: backlog
+   7-4-add-account-deletion-option: backlog
+   7-5-implement-account-deletion: backlog
+   7-6-send-deletion-confirmation-email: backlog
+   7-7-implement-2-year-inactivity-auto-delete: backlog
+   7-8-build-settings-page: backlog
+      epic-7-retrospective: optional

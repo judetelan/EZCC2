@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DebtFree - Design Directions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            color: #1f2937;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #6b7280;
+            margin-bottom: 40px;
+        }
+
+        .directions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .direction-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .direction-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .direction-header {
+            background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);
+            color: white;
+            padding: 20px;
+        }
+
+        .direction-number {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            opacity: 0.8;
+            margin-bottom: 4px;
+        }
+
+        .direction-name {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .direction-description {
+            color: #6b7280;
+            padding: 16px 20px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .mockup-container {
+            padding: 20px;
+            background: #f9fafb;
+        }
+
+        .mockup-phone {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .mockup-phone-header {
+            background: #1E40AF;
+            color: white;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+        }
+
+        .mockup-phone-content {
+            padding: 16px;
+        }
+
+        .ai-card {
+            background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+
+        .ai-card-small {
+            background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);
+            color: white;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+
+        .ai-header {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            opacity: 0.9;
+            margin-bottom: 6px;
+        }
+
+        .ai-text {
+            font-size: 0.95rem;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        .ai-text-sm {
+            font-size: 0.85rem;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        .ai-button {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.8rem;
+            background: white;
+            color: #1f2937;
+        }
+
+        .utilization-card {
+            background: white;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .utilization-card-small {
+            background: white;
+            border-radius: 6px;
+            padding: 8px;
+            margin-bottom: 8px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .util-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .util-title {
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+
+        .util-title-sm {
+            font-weight: 600;
+            font-size: 0.7rem;
+        }
+
+        .util-badge {
+            padding: 2px 8px;
+            border-radius: 8px;
+            font-size: 0.65rem;
+            font-weight: 600;
+        }
+
+        .progress-bar {
+            height: 6px;
+            border-radius: 3px;
+            background: #e5e7eb;
+            overflow: hidden;
+        }
+
+        .progress-bar-sm {
+            height: 4px;
+            border-radius: 2px;
+            background: #e5e7eb;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 3px;
+        }
+
+        .util-details {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 6px;
+            font-size: 0.7rem;
+            color: #6b7280;
+        }
+
+        .card-item {
+            background: white;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 8px;
+            border-left: 3px solid;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-item-sm {
+            background: white;
+            border-radius: 6px;
+            padding: 8px;
+            margin-bottom: 6px;
+            border-left: 2px solid;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card-left-sm {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .bank-badge {
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.6rem;
+            font-weight: 600;
+        }
+
+        .bank-badge-sm {
+            padding: 1px 4px;
+            border-radius: 3px;
+            font-size: 0.55rem;
+            font-weight: 600;
+        }
+
+        .card-name {
+            font-weight: 500;
+            font-size: 0.85rem;
+        }
+
+        .card-name-sm {
+            font-weight: 500;
+            font-size: 0.75rem;
+        }
+
+        .card-balance {
+            font-weight: 600;
+            font-size: 0.9rem;
+            font-family: 'Courier New', monospace;
+        }
+
+        .card-balance-sm {
+            font-weight: 600;
+            font-size: 0.8rem;
+            font-family: 'Courier New', monospace;
+        }
+
+        .upcoming-payments {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .upcoming-title {
+            font-weight: 600;
+            font-size: 0.8rem;
+            margin-bottom: 8px;
+        }
+
+        .payment-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 0;
+            font-size: 0.75rem;
+        }
+
+        .payment-date {
+            color: #6b7280;
+        }
+
+        .payment-amount {
+            font-weight: 600;
+            font-family: 'Courier New', monospace;
+        }
+
+        .nav-bar {
+            background: white;
+            border-top: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 0;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.65rem;
+            color: #6b7280;
+        }
+
+        .nav-item.active {
+            color: #1E40AF;
+        }
+
+        .nav-icon {
+            width: 24px;
+            height: 24px;
+            background: #e5e7eb;
+            border-radius: 4px;
+        }
+
+        .nav-item.active .nav-icon {
+            background: #1E40AF;
+        }
+
+        .grid-dashboard {
+            display: grid;
+            gap: 12px;
+        }
+
+        .grid-2-col {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .grid-3-col {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .stat-item {
+            background: white;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #e5e7eb;
+        }
+
+        .stat-label {
+            font-size: 0.7rem;
+            color: #6b7280;
+            margin-bottom: 4px;
+        }
+
+        .stat-value {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1E40AF;
+            font-family: 'Courier New', monospace;
+        }
+
+        .progress-section {
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .progress-section-sm {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .progress-title {
+            font-weight: 600;
+            font-size: 0.8rem;
+            margin-bottom: 8px;
+        }
+
+        .chart-placeholder {
+            background: white;
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+            border: 1px dashed #d1d5db;
+            color: #6b7280;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            .directions-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 DebtFree Design Directions</h1>
+        <p class="subtitle">Click on any direction to explore in detail. Hover for quick preview.</p>
+
+        <div class="directions-grid">
+            <!-- Direction 1: Minimal Focus -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 1</div>
+                    <div class="direction-name">Minimal Focus</div>
+                </div>
+                <div class="direction-description">
+                    AI insight dominates with maximum white space. Clean, focused, supports Relief emotional goal through simplicity. Primary action is unmissable.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 320px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="ai-card">
+                                <div class="ai-header">AI Recommendation</div>
+                                <div class="ai-text">Pay BDO ₱12,000 to save ₱1,230 in interest</div>
+                                <button class="ai-button">Log This Payment</button>
+                            </div>
+
+                            <div style="text-align: center; margin: 32px 0; color: #9CA3AF; font-size: 0.85rem;">
+                                <div>───</div>
+                                <div style="margin: 8px 0;">Your complete debt picture</div>
+                                <div>───</div>
+                            </div>
+
+                            <div class="utilization-card">
+                                <div class="util-header">
+                                    <div class="util-title">Total Utilization</div>
+                                    <div class="util-badge" style="background: #10B981; color: white;">67%</div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                                </div>
+                                <div class="util-details">
+                                    <span>₱45,000 used</span>
+                                    <span>₱67,000 available</span>
+                                </div>
+                            </div>
+
+                            <div class="card-item" style="border-left-color: #004596;">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #004596; color: white;">BDO</span>
+                                    <span class="card-name">Gold</span>
+                                </div>
+                                <div class="card-balance">₱23,000</div>
+                            </div>
+
+                            <div class="card-item" style="border-left-color: #D32F2F;">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #D32F2F; color: white;">BPI</span>
+                                    <span class="card-name">Platinum</span>
+                                </div>
+                                <div class="card-balance">₱22,000</div>
+                            </div>
+                        </div>
+                        <div class="nav-bar">
+                            <div class="nav-item active">
+                                <div class="nav-icon"></div>
+                                <span>Home</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Cards</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Payments</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direction 2: Balanced Dashboard -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 2</div>
+                    <div class="direction-name">Balanced Dashboard</div>
+                </div>
+                <div class="direction-description">
+                    AI insight + summary + equal widget space. Balanced information hierarchy, good for dashboard deep-dives. All key metrics visible at glance.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 320px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="ai-card-small">
+                                <div class="ai-header">AI Recommendation</div>
+                                <div class="ai-text-sm">Pay BDO ₱12,000 to save ₱1,230</div>
+                            </div>
+
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <div class="stat-label">Total Debt</div>
+                                    <div class="stat-value">₱112,000</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Utilization</div>
+                                    <div class="stat-value">67%</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Interest/Mo</div>
+                                    <div class="stat-value">₱8,500</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Saved</div>
+                                    <div class="stat-value">₱3,460</div>
+                                </div>
+                            </div>
+
+                            <div class="grid-dashboard grid-2-col">
+                                <div class="utilization-card-small">
+                                    <div class="util-header">
+                                        <div class="util-title-sm">Utilization</div>
+                                        <div class="util-badge" style="background: #10B981; color: white;">67%</div>
+                                    </div>
+                                    <div class="progress-bar-sm">
+                                        <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="utilization-card-small">
+                                    <div class="util-header">
+                                        <div class="util-title-sm">Progress</div>
+                                        <div class="util-badge" style="background: #3B82F6; color: white;">↓12%</div>
+                                    </div>
+                                    <div class="progress-bar-sm">
+                                        <div class="progress-fill" style="width: 88%; background: #3B82F6;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="upcoming-payments">
+                                <div class="upcoming-title">Upcoming Payments</div>
+                                <div class="payment-item">
+                                    <span class="payment-date">BDO - Jan 10</span>
+                                    <span class="payment-amount">₱8,750</span>
+                                </div>
+                                <div class="payment-item">
+                                    <span class="payment-date">BPI - Jan 15</span>
+                                    <span class="payment-amount">₱6,200</span>
+                                </div>
+                            </div>
+
+                            <div class="card-item-sm" style="border-left-color: #004596;">
+                                <div class="card-left-sm">
+                                    <span class="bank-badge-sm" style="background: #004596; color: white;">BDO</span>
+                                    <span class="card-name-sm">Gold</span>
+                                </div>
+                                <div class="card-balance-sm">₱23,000</div>
+                            </div>
+                        </div>
+                        <div class="nav-bar">
+                            <div class="nav-item active">
+                                <div class="nav-icon"></div>
+                                <span>Home</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Cards</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Payments</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direction 3: Card-Centric -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 3</div>
+                    <div class="direction-name">Card-Centric</div>
+                </div>
+                <div class="direction-description">
+                    Credit cards prominent, AI insight as widget. Emphasizes the debt users are managing. Good for users with 3-6 cards.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 320px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="card-item" style="border-left-color: #004596; border: 2px solid #1E40AF; border-left-width: 4px;">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #004596; color: white;">BDO</span>
+                                    <span class="card-name">Gold</span>
+                                </div>
+                                <div class="card-balance">₱23,000</div>
+                            </div>
+
+                            <div class="card-item" style="border-left-color: #D32F2F; border: 2px solid #1E40AF; border-left-width: 4px;">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #D32F2F; color: white;">BPI</span>
+                                    <span class="card-name">Platinum</span>
+                                </div>
+                                <div class="card-balance">₱22,000</div>
+                            </div>
+
+                            <div class="card-item" style="border-left-color: #007833; border: 2px solid #1E40AF; border-left-width: 4px;">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #007833; color: white;">MB</span>
+                                    <span class="card-name">Mastercard</span>
+                                </div>
+                                <div class="card-balance">₱34,000</div>
+                            </div>
+
+                            <div class="card-item" style="border-left-color: #FFD700; border: 2px solid #1E40AF; border-left-width: 4px;">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #FFD700; color: white;">SB</span>
+                                    <span class="card-name">Complete</span>
+                                </div>
+                                <div class="card-balance">₱33,000</div>
+                            </div>
+
+                            <div class="ai-card-small" style="margin-top: 16px;">
+                                <div class="ai-header">AI Recommendation</div>
+                                <div class="ai-text-sm">Pay BDO ₱12,000 to save ₱1,230</div>
+                                <button class="ai-button">Log Payment</button>
+                            </div>
+                        </div>
+                        <div class="nav-bar">
+                            <div class="nav-item active">
+                                <div class="nav-icon"></div>
+                                <span>Home</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Cards</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Payments</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direction 4: Data-Dense -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 4</div>
+                    <div class="direction-name">Data-Dense</div>
+                </div>
+                <div class="direction-description">
+                    More information visible, analytics preview. Good for desktop deep-dives and power users. May overwhelm on first visit.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 320px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="ai-card-small">
+                                <div class="ai-header">AI Recommendation</div>
+                                <div class="ai-text-sm">Pay BDO ₱12,000 to save ₱1,230</div>
+                            </div>
+
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <div class="stat-label">Total Debt</div>
+                                    <div class="stat-value">₱112,000</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Utilization</div>
+                                    <div class="stat-value">67%</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Interest/Mo</div>
+                                    <div class="stat-value">₱8,500</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Saved</div>
+                                    <div class="stat-value">₱3,460</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Available</div>
+                                    <div class="stat-value">₱67,000</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-label">Cards</div>
+                                    <div class="stat-value">4</div>
+                                </div>
+                            </div>
+
+                            <div class="chart-placeholder" style="margin-bottom: 12px;">
+                                📊 Debt Trend (6 months)
+                            </div>
+
+                            <div class="grid-dashboard grid-2-col">
+                                <div class="utilization-card-small">
+                                    <div class="util-header">
+                                        <div class="util-title-sm">BDO</div>
+                                        <div class="util-badge" style="background: #10B981; color: white;">51%</div>
+                                    </div>
+                                    <div class="progress-bar-sm">
+                                        <div class="progress-fill" style="width: 51%; background: #10B981;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="utilization-card-small">
+                                    <div class="util-header">
+                                        <div class="util-title-sm">BPI</div>
+                                        <div class="util-badge" style="background: #F59E0B; color: white;">73%</div>
+                                    </div>
+                                    <div class="progress-bar-sm">
+                                        <div class="progress-fill" style="width: 73%; background: #F59E0B;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nav-bar">
+                            <div class="nav-item active">
+                                <div class="nav-icon"></div>
+                                <span>Home</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Cards</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Payments</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direction 5: Action-First -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 5</div>
+                    <div class="direction-name">Action-First</div>
+                </div>
+                <div class="direction-description">
+                    Strong CTAs, AI insight as action card. Focuses on getting users to act (log payments). Good for driving engagement.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 320px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="ai-card">
+                                <div class="ai-header">AI Recommendation</div>
+                                <div class="ai-text">Pay BDO ₱12,000 to save ₱1,230 in interest</div>
+                                <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                    <button class="ai-button" style="flex: 1; text-align: center;">Log Payment</button>
+                                    <button class="ai-button" style="flex: 1; text-align: center; background: rgba(255,255,255,0.2); color: white;">Remind Me</button>
+                                </div>
+                            </div>
+
+                            <div style="margin-top: 16px;">
+                                <div class="upcoming-title" style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span>Quick Actions</span>
+                                    <span style="font-size: 0.7rem; color: #6b7280;">3 pending</span>
+                                </div>
+                                <div class="payment-item" style="background: #f9fafb; border-radius: 8px; padding: 8px;">
+                                    <span>Log purchase</span>
+                                    <span style="font-weight: 600;">→</span>
+                                </div>
+                                <div class="payment-item" style="background: #f9fafb; border-radius: 8px; padding: 8px;">
+                                    <span>Add card</span>
+                                    <span style="font-weight: 600;">→</span>
+                                </div>
+                                <div class="payment-item" style="background: #f9fafb; border-radius: 8px; padding: 8px;">
+                                    <span>View calendar</span>
+                                    <span style="font-weight: 600;">→</span>
+                                </div>
+                            </div>
+
+                            <div class="progress-section">
+                                <div class="progress-title">Your Progress</div>
+                                <div class="utilization-card">
+                                    <div class="util-header">
+                                        <div class="util-title">Utilization</div>
+                                        <div class="util-badge" style="background: #10B981; color: white;">67%</div>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                                    </div>
+                                    <div class="util-details">
+                                        <span>↓ 12% from 3 mo ago</span>
+                                        <span>Goal: 50%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nav-bar">
+                            <div class="nav-item active">
+                                <div class="nav-icon"></div>
+                                <span>Home</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Cards</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Payments</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direction 6: Progress-Focused -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 6</div>
+                    <div class="direction-name">Progress-Focused</div>
+                </div>
+                <div class="direction-description">
+                    Emphasis on trends and progress visualization. Motivation through visible improvement. Good for long-term users tracking debt reduction.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 320px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="chart-placeholder">
+                                📈 Debt Trend
+                                <div style="font-size: 0.7rem; margin-top: 4px;">6 months: ₱125,000 → ₱112,000</div>
+                            </div>
+
+                            <div class="grid-dashboard grid-2-col">
+                                <div class="utilization-card">
+                                    <div class="util-header">
+                                        <div class="util-title">Utilization</div>
+                                        <div class="util-badge" style="background: #10B981; color: white;">67%</div>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                                    </div>
+                                    <div class="util-details">
+                                        <span>↓ 12% (3 mo)</span>
+                                        <span>Goal: 50%</span>
+                                    </div>
+                                </div>
+
+                                <div class="utilization-card">
+                                    <div class="util-header">
+                                        <div class="util-title">Interest Saved</div>
+                                        <div class="util-badge" style="background: #3B82F6; color: white;">₱3,460</div>
+                                    </div>
+                                    <div class="progress-bar-sm" style="margin-top: 8px;">
+                                        <div class="progress-fill" style="width: 23%; background: #3B82F6;"></div>
+                                    </div>
+                                    <div class="util-details">
+                                        <span>₱1,230 this mo</span>
+                                        <span>YTD: ₱3,460</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ai-card-small" style="margin-top: 12px;">
+                                <div class="ai-header">AI Recommendation</div>
+                                <div class="ai-text-sm">Pay BDO ₱12,000 to save ₱1,230</div>
+                                <button class="ai-button">Log Payment</button>
+                            </div>
+
+                            <div class="progress-section-sm">
+                                <div class="progress-title">Milestones</div>
+                                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                                    <span class="bank-badge" style="background: #10B981; color: white;">Paid 1st card</span>
+                                    <span class="bank-badge" style="background: #E5E7EB; color: white;">Save ₱5K</span>
+                                    <span class="bank-badge" style="background: #E5E7EB; color: white;">Util &lt; 50%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nav-bar">
+                            <div class="nav-item active">
+                                <div class="nav-icon"></div>
+                                <span>Home</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Cards</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Payments</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direction 7: Mobile-Optimized -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 7</div>
+                    <div class="direction-name">Mobile-Optimized</div>
+                </div>
+                <div class="direction-description">
+                    Stacked, touch-optimized. Large touch targets, minimal scrolling. Perfect for Filipino market mobile-first behavior.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 320px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="ai-card">
+                                <div class="ai-header">AI Recommendation</div>
+                                <div class="ai-text">Pay BDO ₱12,000 to save ₱1,230</div>
+                                <button class="ai-button" style="width: 100%; padding: 12px; margin-top: 8px;">Log This Payment</button>
+                            </div>
+
+                            <div class="card-item" style="margin-top: 16px;">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #004596; color: white;">BDO</span>
+                                    <span class="card-name">Gold</span>
+                                </div>
+                                <div class="card-balance">₱23,000</div>
+                            </div>
+
+                            <div class="card-item">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #D32F2F; color: white;">BPI</span>
+                                    <span class="card-name">Platinum</span>
+                                </div>
+                                <div class="card-balance">₱22,000</div>
+                            </div>
+
+                            <div class="card-item">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #007833; color: white;">MB</span>
+                                    <span class="card-name">Mastercard</span>
+                                </div>
+                                <div class="card-balance">₱34,000</div>
+                            </div>
+
+                            <div class="card-item">
+                                <div class="card-left">
+                                    <span class="bank-badge" style="background: #FFD700; color: white;">SB</span>
+                                    <span class="card-name">Complete</span>
+                                </div>
+                                <div class="card-balance">₱33,000</div>
+                            </div>
+                        </div>
+                        <div class="nav-bar">
+                            <div class="nav-item active">
+                                <div class="nav-icon"></div>
+                                <span>Home</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Cards</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>Payments</span>
+                            </div>
+                            <div class="nav-item">
+                                <div class="nav-icon"></div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Direction 8: Desktop-Focused -->
+            <div class="direction-card">
+                <div class="direction-header">
+                    <div class="direction-number">Direction 8</div>
+                    <div class="direction-name">Desktop-Focused</div>
+                </div>
+                <div class="direction-description">
+                    Grid-based, multi-column layout. Dashboard widgets organized in columns. Optimized for 15-30 minute deep-dive sessions.
+                </div>
+                <div class="mockup-container">
+                    <div class="mockup-phone" style="max-width: 480px;">
+                        <div class="mockup-phone-header">
+                            <div class="nav-icon" style="width: 20px; height: 20px; background: rgba(255,255,255,0.3);"></div>
+                            <span>DebtFree - Dashboard</span>
+                        </div>
+                        <div class="mockup-phone-content">
+                            <div class="grid-dashboard grid-3-col">
+                                <div style="grid-column: span 2;">
+                                    <div class="ai-card">
+                                        <div class="ai-header">AI Recommendation</div>
+                                        <div class="ai-text">Pay BDO ₱12,000 to save ₱1,230 in interest</div>
+                                        <button class="ai-button">Log This Payment</button>
+                                    </div>
+
+                                    <div class="grid-dashboard grid-2-col" style="margin-top: 12px;">
+                                        <div class="stats-grid">
+                                            <div class="stat-item">
+                                                <div class="stat-label">Total Debt</div>
+                                                <div class="stat-value">₱112,000</div>
+                                            </div>
+                                            <div class="stat-item">
+                                                <div class="stat-label">Utilization</div>
+                                                <div class="stat-value">67%</div>
+                                            </div>
+                                            <div class="stat-item">
+                                                <div class="stat-label">Interest/Mo</div>
+                                                <div class="stat-value">₱8,500</div>
+                                            </div>
+                                            <div class="stat-item">
+                                                <div class="stat-label">Saved</div>
+                                                <div class="stat-value">₱3,460</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="chart-placeholder" style="grid-row: span 2;">
+                                            📊 Utilization Trend
+                                        </div>
+                                    </div>
+
+                                    <div class="chart-placeholder" style="margin-top: 12px;">
+                                        📈 Debt Trend (6 months)
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <div class="utilization-card" style="margin-bottom: 12px;">
+                                        <div class="util-header">
+                                            <div class="util-title">BDO Gold</div>
+                                            <div class="util-badge" style="background: #10B981; color: white;">51%</div>
+                                        </div>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 51%; background: #10B981;"></div>
+                                        </div>
+                                        <div class="util-details">
+                                            <span>₱23,000</span>
+                                            <span>₱22,000 left</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="utilization-card" style="margin-bottom: 12px;">
+                                        <div class="util-header">
+                                            <div class="util-title">BPI Platinum</div>
+                                            <div class="util-badge" style="background: #F59E0B; color: white;">73%</div>
+                                        </div>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 73%; background: #F59E0B;"></div>
+                                        </div>
+                                        <div class="util-details">
+                                            <span>₱22,000</span>
+                                            <span>₱8,100 left</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="upcoming-payments">
+                                        <div class="upcoming-title">Upcoming</div>
+                                        <div class="payment-item">
+                                            <span class="payment-date">Jan 10 - BDO</span>
+                                            <span class="payment-amount">₱8,750</span>
+                                        </div>
+                                        <div class="payment-item">
+                                            <span class="payment-date">Jan 15 - BPI</span>
+                                            <span class="payment-amount">₱6,200</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="background: white; border-radius: 12px; padding: 24px; max-width: 800px; margin: 0 auto; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+            <h2 style="margin-bottom: 16px;">🎯 Design Evaluation Criteria</h2>
+            <div style="color: #6b7280; line-height: 1.6;">
+                <p style="margin-bottom: 8px;">As you explore these design directions, consider:</p>
+                <ul style="margin-left: 20px;">
+                    <li style="margin-bottom: 8px;"><strong>Layout Intuitiveness:</strong> Which information hierarchy matches your priorities? (AI insight first vs. balanced vs. cards first)</li>
+                    <li style="margin-bottom: 8px;"><strong>Interaction Style:</strong> Which interaction style fits your core experience? (View-only vs. action-first vs. progress-focused)</li>
+                    <li style="margin-bottom: 8px;"><strong>Visual Weight:</strong> Which visual density feels right for your brand? (Minimal vs. data-dense vs. balanced)</li>
+                    <li style="margin-bottom: 8px;"><strong>Mobile vs. Desktop:</strong> Which approach matches your target users? (Filipino market is mobile-first)</li>
+                    <li style="margin-bottom: 8px;"><strong>Emotional Goal:</strong> Which direction best supports Relief + Confidence? (Clean white space vs. lots of widgets)</li>
+                    <li style="margin-bottom: 8px;"><strong>Progressive Revelation:</strong> Which reveals complexity gradually vs. showing everything at once?</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

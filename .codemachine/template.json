@@ -1,0 +1,59 @@
+{
+  "autonomousMode": true,
+  "controllerConfig": {
+    "agentId": "bmad-po",
+    "sessionId": "ses_47028f535ffeUgMWYrhK0MkGsH",
+    "monitoringId": 3
+  },
+  "lastUpdated": "2026-01-06T14:05:07.782Z",
+  "projectName": "ezcc",
+  "selectedTrack": "medium",
+  "selectedConditions": [
+    "has_ui"
+  ],
+  "completedSteps": {
+    "0": {
+      "sessionId": "ses_47028a255ffe94QTqblqoo5bBc",
+      "monitoringId": 4,
+      "completedAt": "2026-01-05T21:45:24.309Z"
+    },
+    "1": {
+      "sessionId": "ses_46fe0bba9ffeRFHkxOw3aE0t5o",
+      "monitoringId": 5,
+      "completedAt": "2026-01-05T22:26:13.217Z"
+    },
+    "2": {
+      "sessionId": "ses_46fbb620affeYIQ7xbdpSxbRW9",
+      "monitoringId": 6,
+      "completedAt": "2026-01-05T23:21:43.156Z"
+    },
+    "3": {
+      "sessionId": "ses_46f88946bffeYIQZp1LCIs6ZOi",
+      "monitoringId": 7,
+      "completedAt": "2026-01-06T10:32:59.512Z"
+    },
+    "4": {
+      "sessionId": "ses_46d21f94affe666zGp0l2V4cMm",
+      "monitoringId": 8,
+      "completedAt": "2026-01-06T10:34:10.009Z"
+    },
+    "5": {
+      "sessionId": "ses_46c6adb4bffeLHLGeybNSNsCkr",
+      "monitoringId": 15,
+      "completedAt": "2026-01-06T14:05:07.750Z"
+    },
+    "6": {
+      "sessionId": "ses_46cad7539ffewq7h4byuEisYeC",
+      "monitoringId": 13,
+      "completedAt": "2026-01-06T12:58:23.244Z"
+    },
+    "7": {
+      "sessionId": "ses_46c9ce579ffefOB2iQ6Lt7h35L",
+      "monitoringId": 14,
+      "completedAt": "2026-01-06T13:53:02.776Z"
+    }
+  },
+  "notCompletedSteps": [
+    6
+  ]
+}

@@ -1,0 +1,6 @@
+[CYAN]===╭─ Agent 1: bmad-po ─────────────────────────────────────────────
+[CYAN]   Started: 2026-01-05 20:21:01
+[CYAN]   Prompt: # System Files Protection
+[CYAN]╰───────────────────────────────────────────────────────────────
+
+[STDERR] It seems that your package manager failed to install the right version of the opencode CLI for your platform. You can try manually installing the "opencode-linux-x64" package

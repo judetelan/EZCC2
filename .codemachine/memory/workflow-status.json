@@ -1,0 +1,81 @@
+{
+  "workflow": "create-prd",
+  "status": "completed",
+  "startedAt": "2026-01-05T20:27:10.306Z",
+  "completedAt": "2026-01-05T21:00:00.000Z",
+  "currentStep": 10,
+  "totalSteps": 10,
+  "prdDocument": ".codemachine/artifacts/prd-2026-01-05.md",
+  "steps": [
+    {
+      "stepId": "step-01-discovery",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:27:10.306Z",
+      "completedAt": "2026-01-05T20:31:05.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-02-success",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:31:05.000Z",
+      "completedAt": "2026-01-05T20:35:12.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-03-journeys",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:35:12.000Z",
+      "completedAt": "2026-01-05T20:38:47.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-04-domain",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:38:47.000Z",
+      "completedAt": "2026-01-05T20:41:53.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-05-innovation",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:41:53.000Z",
+      "completedAt": "2026-01-05T20:42:47.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-06-project-type",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:42:47.000Z",
+      "completedAt": "2026-01-05T20:45:08.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-07-scoping",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:45:08.000Z",
+      "completedAt": "2026-01-05T20:48:19.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-08-functional",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:48:19.000Z",
+      "completedAt": "2026-01-05T20:51:05.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-09-nonfunctional",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:51:05.000Z",
+      "completedAt": "2026-01-05T20:54:16.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    },
+    {
+      "stepId": "step-10-completion",
+      "status": "completed",
+      "startedAt": "2026-01-05T20:54:16.000Z",
+      "completedAt": "2026-01-05T21:00:00.000Z",
+      "artifact": ".codemachine/artifacts/prd-2026-01-05.md"
+    }
+  ]
+}

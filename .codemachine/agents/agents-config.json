@@ -1,0 +1,32 @@
+[
+  {
+    "id": "founder-architect",
+    "name": "Founder Architect",
+    "description": "Handle foundational architecture tasks"
+  },
+  {
+    "id": "structural-data-architect",
+    "name": "Structure Architect",
+    "description": "Define the static structure of the system, components hierarchy, and data organization"
+  },
+  {
+    "id": "behavior-architect",
+    "name": "Behavior Architect",
+    "description": "Define dynamic interactions, data flows, and communication patterns between components"
+  },
+  {
+    "id": "operational-architect",
+    "name": "Ops Architect",
+    "description": "Handle deployment, operations, security, and documentation architecture"
+  },
+  {
+    "id": "ui-ux-architect",
+    "name": "UI/UX Architect",
+    "description": "Define user interface architecture, design systems, component hierarchies, and user experience patterns"
+  },
+  {
+    "id": "file-assembler",
+    "name": "File Assembler",
+    "description": "Execute commands and create manifest files from architecture outputs"
+  }
+]

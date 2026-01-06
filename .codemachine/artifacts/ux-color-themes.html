@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DebtFree - Color Theme Visualizer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            color: #1f2937;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #6b7280;
+            margin-bottom: 40px;
+        }
+
+        .theme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .theme-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .theme-name {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .theme-description {
+            color: #6b7280;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .color-swatch {
+            border-radius: 8px;
+            padding: 16px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .color-name {
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            opacity: 0.9;
+        }
+
+        .color-value {
+            font-family: 'Courier New', monospace;
+            font-size: 0.75rem;
+            opacity: 0.8;
+        }
+
+        .ui-preview {
+            margin-top: 20px;
+        }
+
+        .ui-preview-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            color: #6b7280;
+        }
+
+        .ai-insight-card {
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 16px;
+            color: white;
+        }
+
+        .ai-insight-header {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+
+        .ai-insight-text {
+            font-size: 1.25rem;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 12px;
+        }
+
+        .ai-insight-button {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            background: white;
+            color: #1f2937;
+            transition: transform 0.2s;
+        }
+
+        .ai-insight-button:hover {
+            transform: translateY(-2px);
+        }
+
+        .utilization-card {
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .utilization-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .utilization-title {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .utilization-badge {
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .progress-bar {
+            height: 8px;
+            border-radius: 4px;
+            background: #e5e7eb;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 4px;
+            transition: width 0.3s ease;
+        }
+
+        .utilization-details {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 8px;
+            font-size: 0.8rem;
+            color: #6b7280;
+        }
+
+        .card-item {
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 8px;
+            border-left: 4px solid;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+        }
+
+        .card-name {
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .card-balance {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .bank-badge {
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            margin-right: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .theme-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 DebtFree Color Theme Options</h1>
+        <p class="subtitle">Choose a visual direction that communicates Relief + Confidence, Calm & Trustworthy</p>
+
+        <div class="theme-grid">
+            <!-- Theme 1: Calm Blue (Primary Recommendation) -->
+            <div class="theme-card">
+                <div class="theme-name">Calm Blue</div>
+                <div class="theme-description">Primary recommendation. Trustworthy, professional, financial. Directly supports Relief + Confidence emotional goals. Familiar color language for fintech.</div>
+
+                <div class="color-palette">
+                    <div class="color-swatch" style="background: #1E40AF; color: white;">
+                        <div class="color-name">Primary</div>
+                        <div class="color-value">#1E40AF</div>
+                    </div>
+                    <div class="color-swatch" style="background: #3B82F6; color: white;">
+                        <div class="color-name">Secondary</div>
+                        <div class="color-value">#3B82F6</div>
+                    </div>
+                    <div class="color-swatch" style="background: #10B981; color: white;">
+                        <div class="color-name">Success</div>
+                        <div class="color-value">#10B981</div>
+                    </div>
+                    <div class="color-swatch" style="background: #F59E0B; color: white;">
+                        <div class="color-name">Warning</div>
+                        <div class="color-value">#F59E0B</div>
+                    </div>
+                    <div class="color-swatch" style="background: #EF4444; color: white;">
+                        <div class="color-name">Destructive</div>
+                        <div class="color-value">#EF4444</div>
+                    </div>
+                    <div class="color-swatch" style="background: #64748B; color: white;">
+                        <div class="color-name">Neutral</div>
+                        <div class="color-value">#64748B</div>
+                    </div>
+                </div>
+
+                <div class="ui-preview">
+                    <div class="ui-preview-title">UI Preview</div>
+
+                    <div class="ai-insight-card" style="background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);">
+                        <div class="ai-insight-header">AI Recommendation</div>
+                        <div class="ai-insight-text">Pay BDO ₱12,000 to save ₱1,230 in interest</div>
+                        <button class="ai-insight-button">Log This Payment</button>
+                    </div>
+
+                    <div class="utilization-card">
+                        <div class="utilization-header">
+                            <div class="utilization-title">Total Utilization</div>
+                            <div class="utilization-badge" style="background: #10B981; color: white;">67%</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                        </div>
+                        <div class="utilization-details">
+                            <span>₱45,000 used</span>
+                            <span>₱67,000 available</span>
+                        </div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #004596;">
+                        <div><span class="bank-badge" style="background: #004596; color: white;">BDO</span><span class="card-name">Gold</span></div>
+                        <div class="card-balance">₱23,000</div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #D32F2F;">
+                        <div><span class="bank-badge" style="background: #D32F2F; color: white;">BPI</span><span class="card-name">Platinum</span></div>
+                        <div class="card-balance">₱22,000</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Theme 2: Serene Green -->
+            <div class="theme-card">
+                <div class="theme-name">Serene Green</div>
+                <div class="theme-description">Growth, progress, money. Strong association with financial success. Supports Motivation + Relief. More unique than blue but still trustworthy.</div>
+
+                <div class="color-palette">
+                    <div class="color-swatch" style="background: #059669; color: white;">
+                        <div class="color-name">Primary</div>
+                        <div class="color-value">#059669</div>
+                    </div>
+                    <div class="color-swatch" style="background: #10B981; color: white;">
+                        <div class="color-name">Secondary</div>
+                        <div class="color-value">#10B981</div>
+                    </div>
+                    <div class="color-swatch" style="background: #3B82F6; color: white;">
+                        <div class="color-name">Success</div>
+                        <div class="color-value">#3B82F6</div>
+                    </div>
+                    <div class="color-swatch" style="background: #F59E0B; color: white;">
+                        <div class="color-name">Warning</div>
+                        <div class="color-value">#F59E0B</div>
+                    </div>
+                    <div class="color-swatch" style="background: #EF4444; color: white;">
+                        <div class="color-name">Destructive</div>
+                        <div class="color-value">#EF4444</div>
+                    </div>
+                    <div class="color-swatch" style="background: #64748B; color: white;">
+                        <div class="color-name">Neutral</div>
+                        <div class="color-value">#64748B</div>
+                    </div>
+                </div>
+
+                <div class="ui-preview">
+                    <div class="ui-preview-title">UI Preview</div>
+
+                    <div class="ai-insight-card" style="background: linear-gradient(135deg, #059669 0%, #10B981 100%);">
+                        <div class="ai-insight-header">AI Recommendation</div>
+                        <div class="ai-insight-text">Pay BDO ₱12,000 to save ₱1,230 in interest</div>
+                        <button class="ai-insight-button">Log This Payment</button>
+                    </div>
+
+                    <div class="utilization-card">
+                        <div class="utilization-header">
+                            <div class="utilization-title">Total Utilization</div>
+                            <div class="utilization-badge" style="background: #10B981; color: white;">67%</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                        </div>
+                        <div class="utilization-details">
+                            <span>₱45,000 used</span>
+                            <span>₱67,000 available</span>
+                        </div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #004596;">
+                        <div><span class="bank-badge" style="background: #004596; color: white;">BDO</span><span class="card-name">Gold</span></div>
+                        <div class="card-balance">₱23,000</div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #D32F2F;">
+                        <div><span class="bank-badge" style="background: #D32F2F; color: white;">BPI</span><span class="card-name">Platinum</span></div>
+                        <div class="card-balance">₱22,000</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Theme 3: Warm Purple -->
+            <div class="theme-card">
+                <div class="theme-name">Warm Purple</div>
+                <div class="theme-description">Premium, modern, sophisticated. Differentiates from traditional fintech (blue/green). More unique brand identity. Still feels trustworthy if not too saturated.</div>
+
+                <div class="color-palette">
+                    <div class="color-swatch" style="background: #7C3AED; color: white;">
+                        <div class="color-name">Primary</div>
+                        <div class="color-value">#7C3AED</div>
+                    </div>
+                    <div class="color-swatch" style="background: #A78BFA; color: white;">
+                        <div class="color-name">Secondary</div>
+                        <div class="color-value">#A78BFA</div>
+                    </div>
+                    <div class="color-swatch" style="background: #10B981; color: white;">
+                        <div class="color-name">Success</div>
+                        <div class="color-value">#10B981</div>
+                    </div>
+                    <div class="color-swatch" style="background: #F59E0B; color: white;">
+                        <div class="color-name">Warning</div>
+                        <div class="color-value">#F59E0B</div>
+                    </div>
+                    <div class="color-swatch" style="background: #EF4444; color: white;">
+                        <div class="color-name">Destructive</div>
+                        <div class="color-value">#EF4444</div>
+                    </div>
+                    <div class="color-swatch" style="background: #64748B; color: white;">
+                        <div class="color-name">Neutral</div>
+                        <div class="color-value">#64748B</div>
+                    </div>
+                </div>
+
+                <div class="ui-preview">
+                    <div class="ui-preview-title">UI Preview</div>
+
+                    <div class="ai-insight-card" style="background: linear-gradient(135deg, #7C3AED 0%, #A78BFA 100%);">
+                        <div class="ai-insight-header">AI Recommendation</div>
+                        <div class="ai-insight-text">Pay BDO ₱12,000 to save ₱1,230 in interest</div>
+                        <button class="ai-insight-button">Log This Payment</button>
+                    </div>
+
+                    <div class="utilization-card">
+                        <div class="utilization-header">
+                            <div class="utilization-title">Total Utilization</div>
+                            <div class="utilization-badge" style="background: #10B981; color: white;">67%</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                        </div>
+                        <div class="utilization-details">
+                            <span>₱45,000 used</span>
+                            <span>₱67,000 available</span>
+                        </div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #004596;">
+                        <div><span class="bank-badge" style="background: #004596; color: white;">BDO</span><span class="card-name">Gold</span></div>
+                        <div class="card-balance">₱23,000</div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #D32F2F;">
+                        <div><span class="bank-badge" style="background: #D32F2F; color: white;">BPI</span><span class="card-name">Platinum</span></div>
+                        <div class="card-balance">₱22,000</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Theme 4: Neutral Slate -->
+            <div class="theme-card">
+                <div class="theme-name">Neutral Slate</div>
+                <div class="theme-description">Clean, minimalist, no-nonsense. Maximum Relief through simplicity. Professional and serious. Differentiates through minimalism, not color.</div>
+
+                <div class="color-palette">
+                    <div class="color-swatch" style="background: #374151; color: white;">
+                        <div class="color-name">Primary</div>
+                        <div class="color-value">#374151</div>
+                    </div>
+                    <div class="color-swatch" style="background: #6B7280; color: white;">
+                        <div class="color-name">Secondary</div>
+                        <div class="color-value">#6B7280</div>
+                    </div>
+                    <div class="color-swatch" style="background: #10B981; color: white;">
+                        <div class="color-name">Success</div>
+                        <div class="color-value">#10B981</div>
+                    </div>
+                    <div class="color-swatch" style="background: #F59E0B; color: white;">
+                        <div class="color-name">Warning</div>
+                        <div class="color-value">#F59E0B</div>
+                    </div>
+                    <div class="color-swatch" style="background: #EF4444; color: white;">
+                        <div class="color-name">Destructive</div>
+                        <div class="color-value">#EF4444</div>
+                    </div>
+                    <div class="color-swatch" style="background: #9CA3AF; color: white;">
+                        <div class="color-name">Neutral</div>
+                        <div class="color-value">#9CA3AF</div>
+                    </div>
+                </div>
+
+                <div class="ui-preview">
+                    <div class="ui-preview-title">UI Preview</div>
+
+                    <div class="ai-insight-card" style="background: linear-gradient(135deg, #374151 0%, #6B7280 100%);">
+                        <div class="ai-insight-header">AI Recommendation</div>
+                        <div class="ai-insight-text">Pay BDO ₱12,000 to save ₱1,230 in interest</div>
+                        <button class="ai-insight-button">Log This Payment</button>
+                    </div>
+
+                    <div class="utilization-card">
+                        <div class="utilization-header">
+                            <div class="utilization-title">Total Utilization</div>
+                            <div class="utilization-badge" style="background: #10B981; color: white;">67%</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 67%; background: #10B981;"></div>
+                        </div>
+                        <div class="utilization-details">
+                            <span>₱45,000 used</span>
+                            <span>₱67,000 available</span>
+                        </div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #004596;">
+                        <div><span class="bank-badge" style="background: #004596; color: white;">BDO</span><span class="card-name">Gold</span></div>
+                        <div class="card-balance">₱23,000</div>
+                    </div>
+
+                    <div class="card-item" style="border-left-color: #D32F2F;">
+                        <div><span class="bank-badge" style="background: #D32F2F; color: white;">BPI</span><span class="card-name">Platinum</span></div>
+                        <div class="card-balance">₱22,000</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
